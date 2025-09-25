@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Button | Mustapha Sghaier</title>
+    <style>
+        button {
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            color: #222;
+            font-weight: bold;
+            font-size: 24px;
+            padding: 16px 40px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+            display: block;
+            margin: 2rem auto;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.3s, background 2s cubic-bezier(0.4,0,0.2,1);
+        }
+        button:hover {
+            transform: scale(1.07);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+            background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            background:
+                linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%),
+                repeating-radial-gradient(circle at 20% 20%, #fbc2eb 0px, #fbc2eb 1px, transparent 2px, transparent 40px);
+            background-blend-mode: multiply;
+        }
+    </style>
+</head>
+<body>
+    <button>Click Me</button>
+</body>
+</html>
